@@ -1,3 +1,3 @@
 This microprocessor design implements forwarding to avoid data hazards.
 
-The .zip file contains all of the necessary files.
+The Project_CMPEN331.xpr.zip file contains all of the necessary files.
