@@ -1,2 +1,3 @@
-The logic can be found in the following path:
-Lab4_CMPEN331/Lab4_CMPEN331.srcs/sources_1/imports/Downloads/Datapath.v
+This microprocessor design implements forwarding to avoid data hazards.
+
+The .zip file contains all of the necessary files.
